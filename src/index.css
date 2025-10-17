@@ -121,7 +121,9 @@ h3 {
     display: flex;
     gap: 2rem;
     padding: 2rem;
+
 }
+
 
 .horizontal-slide:not(.horizontal-spacer) {
     background-color: var(--dark);
